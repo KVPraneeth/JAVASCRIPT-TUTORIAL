@@ -44,7 +44,7 @@ function createBankAccount(val){
         console.log("Negative balance or Invalid argument not allowed");
         return;
     }
-    let balance = val;
+    let balance = val; // let and const are block scoped.
     return {
         deposit : function(amount){
             if(amount <= 0 || Number.isFinite(amount) === false){
