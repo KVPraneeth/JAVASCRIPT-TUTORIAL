@@ -44,7 +44,7 @@ function createBankAccount(val){
         console.log("Negative balance or Invalid argument not allowed");
         return;
     }
-    let balance = val; // let and const are block scoped.
+    let balance = val; // let and const are block scoped. So cannot be accessed outside the function directly.
     return {
         deposit : function(amount){
             if(amount <= 0 || Number.isFinite(amount) === false){

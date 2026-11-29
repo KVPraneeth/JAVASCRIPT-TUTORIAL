@@ -66,7 +66,7 @@ counter.getValue(); // 0
 // Cleaner Implementaion solution - 
 
 function createCounter(){
-    let value = 0;// let and const are block scoped.
+    let value = 0;// let and const are block scoped. So cannot be accessed outside the function directly.
     
         return {
             increment: function(){
